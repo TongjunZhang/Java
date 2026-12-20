@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp
+    spec="$jnlpspec"
+    codebase="$pdacodebase"
+    href="$outputFile">
+  <information>
+    <title>$project.Name $project.version</title>
+    <vendor>$project.Organization.Name</vendor>
+    <homepage href="$project.Url"/>
+    <description>$project.Description</description>
+#if($offlineAllowed)
+    <offline-allowed/>
+#end
+  </information>
+#if($allPermissions)
+  <security>
+     <all-permissions/>
+  </security>
+#end
+  <resources>
+  <j2se version="1.6" initial-heap-size="512m" max-heap-size="1024m" java-vm-args="-XX:MaxPermSize=128m"/>
+     $dependencies
+    <property name="metalsgui.cfgRoot" value="$codebase"/>
+    <property name="metalsgui.pda.wpcfgRoot" value="$pdacodebase"/>
+    <property name="kernel.wrapServices" value="false"/> <!-- no service wrapping it can only lead to problems -->
+    <!-- via the following settings the log4j and application configuration
+         can be deployed on the webstart server and changed their
+         directly without re-deployment.
+         Comment the following lines in if you want to use it.
+    -->
+    <!-- 
+    <property name="metalsgui.log.cfgFile" value="log4j.properties"/>
+    <property name="metalsgui.cfgFile" value="MetalsguiPesPdaApp.properties"/>    
+    -->
+    <property name="Xmx1024M" />
+    <property name="laf.font.monospace" value="true"/>
+    <property name="use.auth" value="true"/>
+  </resources>
+  <application-desc main-class="$mainClass">
+    <argument>-Dwsm.config.file</argument>
+    <argument>WsmConfig.cfg</argument>
+  </application-desc> 
+</jnlp>
+

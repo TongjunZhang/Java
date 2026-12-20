@@ -1,0 +1,38 @@
+dto.label=Environment
+dto.tooltip=Environment
+
+id.label=Id  
+id.tooltip=Id       
+
+valid.label=Valid  
+valid.tooltip=Valid       
+
+createdBy.label=Created by  
+createdBy.tooltip=Created by       
+
+dtUpdated.label=Date updated  
+dtUpdated.tooltip=Date updated      
+
+name.label=Name 
+name.tooltip=Name      
+
+projectId.label=Project id  
+projectId.tooltip=Project id       
+
+comment.label=Comment  
+comment.tooltip=Comment       
+
+dtCreated.label=Creation date  
+dtCreated.tooltip=Creation date      
+
+version.label=Version  
+version.tooltip=Version       
+
+updatedBy.label=Updated by  
+updatedBy.tooltip=Updated by       
+
+roleId.label=Role id  
+roleId.tooltip=Role id       
+
+properties.label=Properties  
+properties.tooltip=Properties       

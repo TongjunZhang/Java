@@ -1,0 +1,12 @@
+pdo.label=    Logische Drucker
+pdo.tooltip=  Logische Drucker benutzt in der POS Konfiguration
+sysprinter.label=       System Drucker 
+sysprinter.tooltip=     Name des Druckers       
+collated.label=       kollationiert  
+collated.tooltip=     kollationiert       
+copies.label=       Kopien  
+copies.tooltip=     Kopien       
+tray.label=       Schacht  
+tray.tooltip=     Schacht       
+printer.label=       Name
+printer.tooltip=     Name des logischen Druckers       

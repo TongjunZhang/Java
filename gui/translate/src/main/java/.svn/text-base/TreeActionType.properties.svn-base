@@ -1,0 +1,10 @@
+pdo.label=Action type
+pdo.tooltip=Action type
+remark.label=Comment  
+remark.tooltip=Comment           
+name.label=Name  
+name.tooltip=Name       
+id.label=Id  
+id.tooltip=Id       
+idMdt.label=Mandator id
+idMdt.tooltip=Mandator id

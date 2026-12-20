@@ -1,0 +1,16 @@
+
+auth.create.comment          = Anlegen Berechtigung
+auth.create.name             = Anlegen
+auth.delete.comment          = L\u00F6schen Berechtigung
+auth.delete.name             = L\u00F6schen
+auth.entitypc.typecomment    = Kontext f\u00FCr entit\u00E4tsbezogene Berechtigungen
+auth.entitypc.typename       = Entit\u00E4t Berechtigungskontext
+auth.msg.connection.error    = Problem mit Anschluss an Auth-Server
+auth.msg.connection.shutdown = Der Anschluss an auth-Server heruntergefahren wurde, bitte neu anmelden.
+auth.msg.sessionkilled       = Sicherheitsservice Nachricht
+auth.msg.title               = Sicherheitsservice Nachricht
+auth.read.comment            = Lesen Berechtigung
+auth.read.name               = Lesen
+auth.update.comment          = \u00C4ndern Berechtigung
+auth.update.name             = \u00C4ndern
+auth.writing.cache.failed    = Der Berechtigungscache konnte nicht geschrieben werden.

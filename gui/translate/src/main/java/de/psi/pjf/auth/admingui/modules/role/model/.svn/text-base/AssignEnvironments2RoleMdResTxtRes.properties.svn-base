@@ -1,0 +1,59 @@
+dto.label=Assign environments
+dto.tooltip=Assign environments
+
+valid.label=Valid  
+valid.tooltip=Valid       
+
+workplaces.label=Assigned workplaces  
+workplaces.tooltip=Assigned Workplaces       
+
+users.label=Assigned users  
+users.tooltip=Assigned users       
+
+environments.label=Assigned environments  
+environments.tooltip=Assigned environments       
+
+boundPermissions.label=Bound permissions  
+boundPermissions.tooltip=Bound permissions       
+
+projectId.label=Project id  
+projectId.tooltip=Project id       
+
+mandators.label=Assigned mandators  
+mandators.tooltip=Assigned mandators       
+
+atomic.label=Atomic  
+atomic.tooltip=Atomic       
+
+updatedBy.label=Updated by  
+updatedBy.tooltip=Updated by       
+
+version.label=Version  
+version.tooltip=Version       
+
+createdBy.label=Created by  
+createdBy.tooltip=Created by       
+
+dtUpdated.label=Date updated  
+dtUpdated.tooltip=Date updated       
+
+trackingSupport.label=Tracking support  
+trackingSupport.tooltip=Tracking support       
+
+childRoles.label=Assigned child roles  
+childRoles.tooltip=Assigned child roles       
+
+name.label=Name
+name.tooltip=Name      
+
+roleType.label=Role type  
+roleType.tooltip=Role type       
+
+comments.label=Comments  
+comments.tooltip=Comments       
+
+dtCreated.label=Creation date  
+dtCreated.tooltip=Creation date       
+
+roleId.label=Role id  
+roleId.tooltip=Role id

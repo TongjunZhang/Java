@@ -1,0 +1,8 @@
+pdo.label=Property
+pdo.tooltip=Property
+key.label=Key
+key.tooltip=Key
+value.label=Value
+value.tooltip=Value
+tocrypt.label=Tocrypt
+tocrypt.tooltip=Tocrypt Flag

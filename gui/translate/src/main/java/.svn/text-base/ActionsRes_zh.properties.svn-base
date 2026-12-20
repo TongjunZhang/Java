@@ -1,0 +1,43 @@
+
+#PosAppMenuActionsRes
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto.PosPrintJob\:\:default.buttontext   = \u6253\u5370\u4EFB\u52A1
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosAlternateReportDto.buttontext = \u5907\u9009\u62A5\u8868
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosDistributorDto.buttontext     = \u96C6\u7FA4\u5206\u53D1
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosPSNAllocDto.buttontext        = PSN\u914D\u989D
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosPrintJob.buttontext           = \u6253\u5370\u4EFB\u52A1
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosPrinterDto.buttontext         = \u6253\u5370\u673A
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosReportDto.buttontext          = \u62A5\u8868
+
+advice.cancel.buttontext          = \u53D6\u6D88
+advice.cancel.tooltip             = \u53D6\u6D88\u5DE5\u4F5C
+
+#Added psigui resources as a patch for COM-GUI-1706
+#AdviceViewResProvider
+adviceView.startdialog.buttontext = \u542F\u52A8\u5DE5\u4F5C
+
+main.posGroup.buttontext     = \u6253\u5370\u670D\u52A1(_P)
+#ReportMenuActionsRes
+main.reportsGroup.buttontext = \u62A5\u8868(_R)
+
+#EtcTextRes
+mdgen.startGenerator.buttontext = \u751F\u6210\u5143\u6570\u636E(_G)
+mdgen.startGenerator.tooltip    = \u5F00\u542F\u5143\u6570\u636E\u751F\u6210\u5668\u5BF9\u8BDD\u6846
+
+#PosActionRes
+pos.cancelPrintJob.buttontext          = \u53D6\u6D88\u6253\u5370
+pos.cancelPrintJob.tooltip             = \u53D6\u6D88\u9009\u5B9A\u6253\u5370\u4EFB\u52A1
+pos.executePrintJob.buttontext         = \u6253\u5370
+pos.executePrintJob.tooltip            = \u6253\u5370\u65B0\u589E\u4EFB\u52A1
+pos.previewPrintJob.buttontext         = \u9884\u89C8
+pos.previewPrintJob.tooltip            = \u9884\u89C8\u65B0\u589E\u6253\u5370\u4EFB\u52A1
+pos.printoutPreviewPrintJob.buttontext = \u6253\u5370
+pos.printoutPreviewPrintJob.tooltip    = \u6253\u5370\u9884\u89C8\u5185\u5BB9
+
+#PreferenceActionRes
+preference.copyProfile.buttontext = \u590D\u5236
+preference.copyProfile.tooltip    = \u590D\u5236\u9009\u4E2D\u7684\u6863\u6848
+
+#ServiceRegistryViewResProvider
+serviceregsitryview.startdialog.buttontext = \u663E\u793A\u6CE8\u518C\u754C\u9762
+
+startupconfigview.startdialog.buttontext = \u5F00\u59CB\u914D\u7F6E

@@ -1,0 +1,7 @@
+propertygroup.common.text=Allgemein
+propertygroup.common.tooltip=Allgemeine Eigenschaften
+propertygroup.query.text=Abfrage
+propertygroup.query.tooltip=Abfrage-Konfiguration
+query_editor.label=Abfrage-Editor
+query.empty.column.name=neu
+navigationtree.label=Navigierbare Entity-Attribute:

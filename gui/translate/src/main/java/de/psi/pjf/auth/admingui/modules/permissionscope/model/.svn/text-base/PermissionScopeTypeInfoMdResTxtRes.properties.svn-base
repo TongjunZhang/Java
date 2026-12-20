@@ -1,0 +1,29 @@
+dto.label=Permission scope type
+dto.tooltip=Permission scope type
+
+id.label=Id  
+id.tooltip=Id       
+
+project.label=Project  
+project.tooltip=Project       
+
+createdBy.label=Created by  
+createdBy.tooltip=Created by       
+
+dtUpdated.label=Date updated  
+dtUpdated.tooltip=Date updated       
+
+name.label=Name  
+name.tooltip=Name       
+
+dtCreated.label=Creation date  
+dtCreated.tooltip=Creation date       
+
+comments.label=Comments  
+comments.tooltip=Comments       
+
+version.label=Version  
+version.tooltip=Version       
+
+updatedBy.label=Updated by  
+updatedBy.tooltip=Updated by       

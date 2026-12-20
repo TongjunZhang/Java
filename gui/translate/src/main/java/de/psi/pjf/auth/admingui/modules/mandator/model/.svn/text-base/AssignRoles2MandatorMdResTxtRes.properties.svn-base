@@ -1,0 +1,35 @@
+assignedRoles.label   =Assigned roles  
+assignedRoles.tooltip =Assigned roles  
+
+comment.label   =Comment  
+comment.tooltip =Comment       
+
+createdBy.label   =Created by\u0009
+createdBy.tooltip =Created by\u0009
+
+dtCreated.label   =Creation date
+dtCreated.tooltip =Creation date
+
+dtUpdated.label   =Updated date
+dtUpdated.tooltip =Updated date
+
+dto.label   =Role assignment
+dto.tooltip =Role assignment
+
+mandatorId.label   =Mandator id  
+mandatorId.tooltip =Mandator id       
+
+name.label   =Name  
+name.tooltip =Name       
+
+trackingSupport.label   =Tracking support  
+trackingSupport.tooltip =Tracking support       
+
+updatedBy.label   =Updated by
+updatedBy.tooltip =Updated by
+
+valid.label   =Valid  
+valid.tooltip =Valid       
+
+version.label   =Version  
+version.tooltip =Version       

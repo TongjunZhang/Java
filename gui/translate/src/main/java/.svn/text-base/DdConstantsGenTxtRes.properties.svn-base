@@ -1,0 +1,6 @@
+#Developer tools - don't translate
+ddconstgen.object.startGenerator.buttontext = _Generate Dd object constants
+ddconstgen.object.startGenerator.tootip     = Generation Dd object constants
+
+ddconstgen.model.startGenerator.buttontext = _Generate Dd model constants
+ddconstgen.model.startGenerator.tootip     = Generation Dd model constants

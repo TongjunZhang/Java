@@ -1,0 +1,43 @@
+#AdviceViewResProvider
+adviceView.startdialog.buttontext=Aktive Jobs...
+advice.cancel.buttontext=Cancel
+advice.cancel.tooltip=Cancel job
+
+#EtcTextRes
+mdgen.startGenerator.buttontext = _Generiere Metadata-Resources
+mdgen.startGenerator.tooltip    = \u00D6ffnet einen Dialog zum Starten der Metadaten-Generierung
+
+#PosActionRes
+pos.cancelPrintJob.buttontext  = Druckauftrag abbrechen
+pos.cancelPrintJob.tooltip     = Bricht die selektierten Druckauftr\u00E4ge ab
+pos.executePrintJob.buttontext = Starte Druckauftrag
+pos.executePrintJob.tooltip    = Startet den neugef\u00FCgten Druckauftrag
+pos.previewPrintJob.buttontext = Vorschau
+pos.previewPrintJob.tooltip    = Startet den neugef\u00FCgten Druckauftrag im Vorschau Modus.
+pos.printoutPreviewPrintJob.buttontext = Vorschau drucken
+pos.printoutPreviewPrintJob.tooltip = Druckt den gezeigten Vorschau
+
+#PosAppMenuActionsRes
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto.PosPrintJob\:\:default.buttontext   = Druckauftr\u00E4ge
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosAlternateReportDto.buttontext = Alternative Berichte
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosDistributorDto.buttontext     = Verteiler
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosPSNAllocDto.buttontext        = Zuweisung
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosPrintJob.buttontext           = Druckauftr\u00E4ge
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosPrinterDto.buttontext         = Drucker
+PSIgui_pos_model\:\:de.psi.pjf.gui.base.stdbusiness.pos.dto\:\:PosReportDto.buttontext          = Berichte
+
+main.posGroup.buttontext = _POS
+
+#PreferenceActionRes
+preference.copyProfile.buttontext = Kopieren
+preference.copyProfile.tooltip    = Kopieren Sie das ausgewählte Profil
+
+#ReportMenuActionsRes
+main.reportsGroup.buttontext = _Berichte
+
+#ServiceRegistryViewResProvider
+serviceregsitryview.startdialog.buttontext=Registrierte Services...
+
+#StartupConfigViewResProvider
+startupconfigview.startdialog.buttontext = Startup Konfiguration
+

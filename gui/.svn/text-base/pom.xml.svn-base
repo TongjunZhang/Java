@@ -1,0 +1,167 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+
+	<modelVersion>4.0.0</modelVersion>
+	<artifactId>vamames-parent</artifactId>
+    <packaging>pom</packaging>
+	<parent>
+		<groupId>de.psi.metals.gui</groupId>
+		<artifactId>metalsgui-prjparentpom</artifactId>
+		<version>0.8.3</version>
+	</parent>
+	
+	<modules>
+		<module>./translate</module>
+		<module>./vamames</module>
+		<module>./pda-vamames</module>
+		<module>./od-vamames</module>
+	</modules>
+
+	<name>PSImetals MES Parent</name>
+	<version>0.0.1-SNAPSHOT</version>
+		
+    <description>PSImetals MES for VAMA</description>
+    <url>http://wiki.psi.de/wiki/PBT:PES</url>
+	
+	<profiles>
+		<profile>
+			<id>Dev</id>
+			<activation>
+				<activeByDefault>true</activeByDefault>
+			</activation>
+			<properties>
+				<serverId>ProjectSite-VamamesDev</serverId>
+			    <webstartTitle>Vama development</webstartTitle>
+			    <appserver>172.18.99.150</appserver>
+				<codebase>http://${appserver}/webstart/gui/${project.version}/vamames/webstart/</codebase>
+				<pdacodebase>http://${appserver}/webstart/gui/${project.version}/pda-vamames/webstart/</pdacodebase>
+				<odcodebase>http://${appserver}/webstart/gui/${project.version}/od-vamames/webstart/</odcodebase>
+				<dbSource>Dev</dbSource>
+				<authConf>auth.conf</authConf>
+				<reportserver>http://10.129.1.170/previews</reportserver>
+			</properties>
+		</profile>
+	</profiles>
+	
+	<properties>
+        <mainClass>de.psi.metals.gui.startup.Main</mainClass>
+        <keystore.file>${basedir}/etc/webstart/psi_keystore</keystore.file>
+    </properties>
+    
+    <scm>
+		<connection>scm:svn:svn://172.18.139.22/JISCO/tags/0.1</connection>
+		<developerConnection>scm:svn:svn://172.18.139.22/JISCO/tags/0.1</developerConnection>
+		<url>svn://172.18.139.22/JISCO/tags/0.1</url>
+	</scm>
+   
+    <!-- TODO Define the web site for your project. This is the place where the webstart
+         will be uploaded. The url points to the root of your project's website.
+         Note that it will be used to upload the files by the webstart plugin
+         On the Unix system you would use e.g. the scp protocol for this --> 
+    <distributionManagement>
+        <site>
+            <id>${serverId}</id>
+            <url>scp://${appserver}/home/prj/vamames_root/vamames/clients/gui/${project.version}</url>
+            <!-- for unix you can use scp  <url>scp://server/home/psimetals/website/${project.version}/</url> -->
+            <!-- Note that the user/password for this site's id must be then specified in the maven's settings.xml
+                 of the server. And you must use the scp command once manually on the server to add the server
+                 to the list of trusted servers -->
+        </site>
+    </distributionManagement>
+    
+    <build>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-release-plugin</artifactId>
+				<version>2.0-beta-7</version>
+				<configuration>
+					<preparationGoals>
+						clean verify
+					</preparationGoals>
+					<goals>clean install site-deploy</goals>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+	
+    <!-- You need reporting plugins to create the web-site of the project. The most
+         important part of this will be webstart. -->
+    <reporting>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-project-info-reports-plugin</artifactId>
+                <version>2.1.2</version>
+                <reportSets>
+                    <reportSet>
+                        <reports>
+                            <!-- comment in what you find useful -->
+                            <!-- 
+                            <report>dependencies</report>
+                            <report>dependency-convergence</report>
+                            <report>license</report> 
+                            -->
+                            <report>index</report>
+                            <report>summary</report>
+                            <!--  report>scm</report> -->
+                            <report>javadoc</report>
+                        </reports>
+                    </reportSet>
+                </reportSets>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jxr-plugin</artifactId>
+                <version>2.1</version>
+                <configuration>
+                    <sourceEncoding>UTF-8</sourceEncoding>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-report-plugin
+                </artifactId>
+                <version>2.5</version>
+                <configuration>
+                    <sourceEncoding>UTF-8</sourceEncoding>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-pmd-plugin</artifactId>
+                <version>2.4</version>
+                <configuration>
+                    <aggregate>true</aggregate>
+                    <sourceEncoding>UTF-8</sourceEncoding>
+                    <targetJdk>1.5</targetJdk>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>jdepend-maven-plugin</artifactId>
+                <version>2.0-beta-2</version>
+                <configuration>
+                    <sourceEncoding>UTF-8</sourceEncoding>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>findbugs-maven-plugin</artifactId>
+                <version>2.3.1</version>
+                <configuration>
+                    <sourceEncoding>UTF-8</sourceEncoding>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <version>2.4</version>
+                <configuration>
+                    <encoding>UTF-8</encoding>
+                    <charset>UTF-8</charset>
+                </configuration>
+            </plugin>
+        </plugins>
+    </reporting>
+
+</project>

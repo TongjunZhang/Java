@@ -1,0 +1,7 @@
+#Created by JInto - www.guh-software.de
+#Mon Aug 20 17:14:33 CEST 2012
+ZoneLocationMdViewType.buttontext=Storage locations
+ZoneMdViewType.buttontext=Zones
+ZoneTypeMdViewType.buttontext=Yard Zone Types
+zone.moveright.buttontext=Assign
+zone.remove.buttontext=Remove

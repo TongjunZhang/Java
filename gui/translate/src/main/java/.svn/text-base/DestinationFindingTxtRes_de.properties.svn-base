@@ -1,0 +1,19 @@
+#Created by JInto - www.guh-software.de
+#Thu Jul 12 16:08:06 CEST 2012
+DestFindingLog.OpenLogLevelsTermDialog.buttontext=Protokollbedingungen
+DestFindingLog.clearAllEntries.buttontext=Alle Log-Eintr\u00E4gen l\u00F6schen
+DestFindingLog.terms.last.calculation.buttontext=Letzte Berechnung
+DestFindingLog.terms.matrix.select.buttontext=Matrix
+DestFindingLog.terms.now.buttontext=Jetzt
+DestFindingLog.terms.optimization.select.buttontext=Optimierung
+DestFindingLog.terms.restrictions.select.buttontext=Restriktionen
+DestFindingLogViewType.buttontext=Zielfindungsprotokoll
+DestFindingMatrix.renumberentries.buttontext=Neunummerieren
+DestFindingMatrix.renumberentries.question=Sind Sie sicher, dass Sie neunummerieren m\u00F6chten?
+DestFindingMatrix.renumberentries.title.title.text=Neunummerieren
+DestFindingMatrix.copyentries.buttontext=Kopieren
+DestFindingMatrix.gotoYardLayout.buttontext=Lagerlayout (Zielfeld)
+DestFindingMatrixViewType.buttontext=Zielfindungsmatrix
+DestinationFindingGroup.main.buttontext=Zielfindung
+StorageCriteriaViewType.buttontext=Lagerkriterien
+destination.finding.graph.load.data.exp=Kann Daten f\u00FCr Zielfindungsgraph nicht laden.

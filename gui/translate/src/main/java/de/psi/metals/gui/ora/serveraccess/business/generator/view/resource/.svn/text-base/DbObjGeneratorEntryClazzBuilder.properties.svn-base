@@ -1,0 +1,13 @@
+pdo.label=Database object
+dbObjId.label=Object ID
+dbObjId.tooltip=Object ID
+dbObjName.label=Object name
+dbObjName.tooltip=Object name
+bizContext.label=Business context
+bizContext.tooltip=Context for the object (e.g. GLO)
+javaPackage.label=Java package
+javaPackage.tooltip=Java package to which the generated code belongs
+dbObjType.label=Object type(internal)
+dbObjType.tooltip=Type of object (e.g. PL/SQL or Oracle data type)
+dbObjTypeObj.label=Object type
+dbObjTypeObj.tooltip=Type of object (e.g. PL/SQL or Oracle data type)

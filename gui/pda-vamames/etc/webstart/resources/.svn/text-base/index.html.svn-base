@@ -1,0 +1,25 @@
+<html>
+<head>
+<title>PSImetals Production PDA @ Goofy</title>
+</head>
+<body>
+	<p ALIGN=CENTER>
+    <h1 ALIGN=CENTER></h1>
+		<TABLE BORDER=1 ALIGN=CENTER>
+			<TR>
+				<TD bgcolor="#c0ccff">Description</TD>
+				<TD bgcolor="#c0ccff">Database</TD>
+				<TD bgcolor="#c0ccff">Start</TD>
+				<TD bgcolor="#c0ccff">Documentation</TD>
+			</TR>
+		        <TR>
+				<TD>PSImetals Production PDA</TD>
+				<TD>Oracle 11 on server Goofy</TD>
+				<TD><a href="./psimetalspespda.jnlp" target="_top" title="Java Client">start</a></TD>
+				<TD></TD>
+			</TR>
+			</TR>
+		</TABLE>
+	</p>
+</body>
+</html>

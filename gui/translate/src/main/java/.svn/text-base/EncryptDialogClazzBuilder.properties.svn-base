@@ -1,0 +1,7 @@
+pdo.label=Encrypt Dialog
+pdo.tooltip=Encrypt Dialog
+filePath.label=File Path
+filePath.tooltip=Properties file path
+propertyPdos.label=Properties Pdo List
+propertyPdos.tooltip=Properties Pdo List
+

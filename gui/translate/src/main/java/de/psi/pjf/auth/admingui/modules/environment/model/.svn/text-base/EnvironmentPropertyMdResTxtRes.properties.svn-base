@@ -1,0 +1,32 @@
+dto.label=Properties
+dto.tooltip=Properties
+
+createdBy.label=Created by  
+createdBy.tooltip=Created by       
+
+dtUpdated.label=Updated date  
+dtUpdated.tooltip=Updated date       
+
+value.label=Value  
+value.tooltip=Value      
+
+comment.label=Comment  
+comment.tooltip=Comment       
+
+wrapValue.label=Wrap value  
+wrapValue.tooltip=Wrap value       
+
+key.label=Key  
+key.tooltip=Key       
+
+dtCreated.label=Creation date  
+dtCreated.tooltip=Creation date      
+
+version.label=Version  
+version.tooltip=Version       
+
+updatedBy.label=Updated by  
+updatedBy.tooltip=Updated by       
+
+environmentId.label=Environment id  
+environmentId.tooltip=Environment id       

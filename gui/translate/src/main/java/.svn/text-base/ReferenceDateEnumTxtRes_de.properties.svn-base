@@ -1,0 +1,20 @@
+
+BEGINNING_OF_MONTH = anfang des Monats
+
+BEGINNING_OF_QUARTER = beginn des Quartals
+
+BEGINNING_OF_WEEK = anfang der Woche
+
+BEGINNING_OF_YEAR = anfang des Jahres
+
+END_OF_MONTH = ende des Monats
+
+END_OF_QUARTER = ende des Quartals
+
+END_OF_WEEK = ende der Woche
+
+END_OF_YEAR = ende des Jahres
+
+NOW = jetzt
+
+TODAY = heute

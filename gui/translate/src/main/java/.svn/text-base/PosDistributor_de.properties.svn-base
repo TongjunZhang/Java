@@ -1,0 +1,12 @@
+pdo.label= Verteiler
+pdo.tooltip= Zuweisungen von einem Drucker oder Verteiler zu einem Verteiler.
+distributor.label=       Verteiler  
+distributor.tooltip=     Verteiler       
+collated.label=       kollationiert  
+collated.tooltip=     kollationiert       
+copies.label=       Kopiert  
+copies.tooltip=     Kopiert       
+distOrPrinter.label=       Drucker/Verteiler 
+distOrPrinter.tooltip=     Drucker oder Verteiler zugewiesen zu diesem Verteiler     
+printer.label=       Drucker  
+printer.tooltip=     Drucker       

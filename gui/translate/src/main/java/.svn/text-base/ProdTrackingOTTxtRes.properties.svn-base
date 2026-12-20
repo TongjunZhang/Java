@@ -1,0 +1,70 @@
+
+DowntimesMdViewType.buttontext = Downtime MD
+
+MG.SHOW_ALL.NAME = Show all show all following nodes  
+
+MatEventsOvvViewTemplate.title.text = Material Events Overview
+
+MatEventsOvvViewType.buttontext = Material Event
+
+MatGenealogyView.title.text = Genealogy
+
+PrintLabel.materialInfo = Material Infor
+
+ProdJournalViewType.buttontext = Production Journal
+
+ProductionTrackingMdViewType.buttontext = Production MD
+
+ShiftCancelViewType.buttontext = Cancel
+
+ShiftLogonViewType.buttontext = Logon
+
+ShiftLogoutViewType.buttontext = Logout
+
+downtimes.WantJoining_.question = Do you really want the {0} selected rows to be joined into one row?
+downtimes.begin.buttontext      = _Begin
+downtimes.begin.menutext        = Begin new downtime
+downtimes.begin.tooltip         = Specify the begin of a downtime of a line.
+downtimes.cancel                = Cancel last downtime
+downtimes.cancel.buttontext     = _Cancel last
+downtimes.cancel.menuText       = Cancel last downtime
+downtimes.cancel.tooltip        = Cancel the latest downtime specification.
+downtimes.delete.buttontext     = _Delete
+downtimes.delete.menutext       = Delete downtime
+downtimes.delete.tooltip        = Delete the selected downtime. 
+downtimes.end.buttontext        = E_nd
+downtimes.end.menutext          = End downtime
+downtimes.end.tooltip           = Specify the end of a downtime of a line.
+downtimes.join.buttontext       = _Joining
+downtimes.join.menutext         = Joining more than one downtime
+downtimes.join.tooltip          = Joining 2 or more downtimes to one.
+downtimes.modify.buttontext     = _Modify
+downtimes.modify.menutext       = Modify downtime
+downtimes.modify.tooltip        = Modify a downtime.  
+
+downtimsMD.delete.class  = Child class or display text record(s) found, deleting not allowed!
+downtimsMD.delete.class1 = Deleting line time class root nodes forbidden.
+
+matevents.cancel.buttontext = Cancel
+matevents.cancel.menutext   = Cancel
+matevents.cancel.question   = Do You really want to cancel all the following material events?
+matevents.cancel.title.text = Cancel Material Event
+matevents.cancel.tooltip    = Cancel Material Event
+
+pt.mainMenuGroup.buttontext   = Production Tracking
+pt.masterDataGroup.buttontext = Master Data
+
+shift.cancel.buttontext = Cancel
+shift.cancel.menutext   = Cancel shift
+shift.cancel.tooltip    = Cancel the shift.  
+shift.logon.buttontext  = Logon
+shift.logon.menutext    = Logon shift
+shift.logon.tooltip     = Logon a shift.
+shift.logout.buttontext = Logout
+shift.logout.menutext   = Logout shift
+shift.logout.tooltip    = Logout a shift.
+
+to.validation.selection.downtime.end = Please select only one line time without end time!
+to.validation.selection.shift.cancel = Please select only one not canceled shift!
+to.validation.selection.shift.logon  = The select production line can not do logon operation!
+to.validation.selection.shift.logout = The select production line can not do logout operation!

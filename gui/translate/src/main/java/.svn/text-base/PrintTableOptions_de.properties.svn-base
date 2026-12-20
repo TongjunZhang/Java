@@ -1,0 +1,26 @@
+
+columnTitleFont.label   = Spalte Titel Font
+columnTitleFont.tooltip = Spalte Titel Font
+
+dataFont.label   = Daten Font
+dataFont.tooltip = Daten Font
+
+direction.label        = direction
+direction.tooltip      = direction
+
+directionLabel.label   = Richtung
+directionLabel.tooltip = Richtung
+
+firstHeaderlineFont.label   = Erste Seite Schlagzeile Font
+firstHeaderlineFont.tooltip = Erste Seite Schlagzeile Font
+
+footerFont.label   = Fusszeile Font
+footerFont.tooltip = Fusszeile Font
+
+othersHeaderlineFont.label   = Andere Seiten Schlagzeile Font
+othersHeaderlineFont.tooltip = Andere Seiten Schlagzeile Font
+
+pageFormat.label   = Seite Format
+pageFormat.tooltip = Seite Format
+
+pdo.label = Tabelle Druckeinstellungen

@@ -1,0 +1,10 @@
+query_editor.create.empty.query.column.buttontext=Add empty column
+query_editor.create.empty.query.column.tooltip=Adds an empty query column
+query_editor.create.query.column.buttontext=Add column for attribute
+query_editor.create.query.column.tooltip=Adds a query column for the selected entity attribute
+query_editor.remove.query.column.buttontext=Remove column
+query_editor.remove.query.column.tooltip=Removes the selected query column
+query_editor.save.query.buttontext=Save
+query_editor.save.query.tooltip=Save query
+query_editor.save.query.as.buttontext=Save as...
+query_editor.save.query.as.tooltip=Save query with differing fqn

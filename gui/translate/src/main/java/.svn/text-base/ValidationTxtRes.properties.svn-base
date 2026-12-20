@@ -1,0 +1,5 @@
+#Created by JInto - www.guh-software.de
+#Wed Jun 01 13:11:30 CEST 2011
+validation.notmultipleselection=Only single selection is allowed
+validation.notemptyview = No data to enable this action
+validation.notemptyselection = No records selected

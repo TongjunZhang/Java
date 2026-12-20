@@ -1,0 +1,6 @@
+#Developer tools - don't translate
+pdo.label=DD model
+modelId.label=Model Id
+modelId.tooltip=Model Id
+modelDisplayName.label=Model Display Name
+modelDisplayName.tooltip=Model Display Name

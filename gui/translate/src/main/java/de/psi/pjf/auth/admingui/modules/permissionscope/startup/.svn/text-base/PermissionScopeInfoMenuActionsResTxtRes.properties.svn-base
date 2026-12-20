@@ -1,0 +1,5 @@
+PermissionScopeInfo.default.buttontext =Perm_ission scope
+#PermissionScopeInfo.default.tooltip=Opens the permission scope dialog
+
+PermissionScopeTypeInfo.default.buttontext =Permission scop_e type
+#PermissionScopeTypeInfo.default.tooltip=Permission scope type

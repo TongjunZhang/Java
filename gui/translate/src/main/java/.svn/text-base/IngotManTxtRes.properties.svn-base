@@ -1,0 +1,7 @@
+IngotManViewType.buttontext = Ingot Management
+MATEMERGRECEIPT.INGOT.buttontext = Ingot Receipt
+ingotman.returntoyard.buttontext = Return To Yard
+ingotman.consumption.buttontext = Ingot Consumption
+ingotman.receipt.cancel.buttontext = Return To Supplier
+MATEMERGRECEIPT.DROSSINGOT.buttontext = Dross Ingot Receipt
+ingotman.consumption.confirmMsg = Do you want to book out ingots {0}?

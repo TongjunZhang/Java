@@ -1,0 +1,5 @@
+#Folder's display name
+report.mainMenuGroup.buttontext = Reports
+
+REPORTPREVIEW.buttontext = Preview
+REPORTPRINT.buttontext = Print

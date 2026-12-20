@@ -1,0 +1,14 @@
+dto.label=Permission context
+dto.tooltip=Permission context
+
+id.label=Id  
+id.tooltip=Id       
+
+permissionContextType.label=Context type  
+permissionContextType.tooltip=Context type       
+
+name.label=Name  
+name.tooltip=Name       
+
+comments.label=Comments  
+comments.tooltip=Comments       

@@ -1,0 +1,10 @@
+fullDateTime=HH:mm:ss, EEEE, dd.MM.yyyy
+fullTime=HH:mm:ss:SSSS
+mediumTime=HH:mm:ss
+mediumDateTime=HH:mm, EEEE, dd.MM.yyyy
+shortTime=HH:mm
+longDayMonth=EEEE, d.MMMM
+longDate=dd MMMM yyyy
+shortDayMonth=dd.MMM
+monthYear=MMMM yyyy
+month=MMMM

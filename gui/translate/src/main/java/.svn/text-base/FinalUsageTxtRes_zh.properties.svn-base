@@ -1,0 +1,12 @@
+
+FinalUsageViewType.buttontext = \u5185\u90E8\u8D28\u91CF\u786E\u8BA4
+
+collectResults.buttontext = \u7ED3\u679C\u6536\u96C6
+collectResults.menutext   = \u6536\u96C6\u7ED3\u679C
+collectResults.tooltip    = \u6536\u96C6\u7ED3\u679C
+
+finalAccept.buttontext = \u8D28\u91CF\u786E\u8BA4
+finalAccept.menutext   = \u6700\u7EC8\u786E\u8BA4
+finalAccept.tooltip    = \u6700\u7EC8\u786E\u8BA4
+
+finalUsageMenuGroup.main.buttontext = \u6700\u7EC8\u8D28\u91CF\u786E\u5B9A

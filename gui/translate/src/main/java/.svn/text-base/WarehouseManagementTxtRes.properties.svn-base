@@ -1,0 +1,26 @@
+#Created by JInto - www.guh-software.de
+#Mon Sep 19 15:38:34 CEST 2011
+HallMdViewType.buttontext=Yard Halls
+LineSequenceTypeMdViewType.buttontext=Line Sequence Types
+YardFieldClassesMdViewType.buttontext=Yard Field Classes
+YardGraphicScopeConfigMdViewType.buttontext=Yard Graphic Configuration
+YardInformation.sep.administration=Administration
+YardInformation.sep.attributes=Attributes
+YardInformation.sep.identification=Identification
+YardInformation.sep.layout=Layout
+YardInformation.title.text=Yard information
+YardInformationMdViewType.buttontext=Yard Information 
+YardLayoutViewType.buttontext=Yard Layout
+YardSlotTypeMdViewType.buttontext=Yard Slot Types
+ZoneTypeMdViewType.buttontext=Yard Zone Types
+stockManagementGroup.main.buttontext=Stock Management
+yardinformation.main.buttontext=Yard Information
+ZoneMdViewType.buttontext=Zones
+zone.moveright.buttontext=Move right
+zone.remove.buttontext=Remove
+ZoneLocationMdViewType.buttontext=Storage locations
+OptimizationMdViewType.buttontext=Optimization Crit.
+RestrictionsMdViewType.buttontext=Restrictions Crit.
+
+--- YardLayout restrictions/optimizations
+yardlayout.crit.cannot.delete=Inherited or implicit criteria cannot be deleted!

@@ -1,0 +1,14 @@
+﻿# validation messages
+msg.needvalue = Ein Wert muss eingegeben werden.
+msg.minvalue = Der Wert ist kleiner als der Mindestwert.
+msg.maxvalue = Der Wert ist gr\u00F6\u00DFer als der Maximalwert.
+#
+confirmation.title = Best\u00E4tigung notwendig.
+confirmation.delete = Wollen sie wirklich l\u00F6schen:
+#
+confirmation.error = Fehler gemeldet
+confirmation.error.no = Fehlernummer
+confirmation.error.msg = Fehlernachricht
+#
+confirmation.reassign = Wollen Sie wirklich neu zuweisen:
+

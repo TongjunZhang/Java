@@ -1,0 +1,29 @@
+dto.label=Mandator
+dto.tooltip=Mandator
+
+valid.label=Valid  
+valid.tooltip=Valid       
+
+createdBy.label=Created by  
+createdBy.tooltip=Created by       
+
+mandatorId.label=Mandator id  
+mandatorId.tooltip=Mandator id       
+
+dtUpdated.label=Date updated  
+dtUpdated.tooltip=Date updated       
+
+name.label=Name  
+name.tooltip=Name       
+
+comment.label=Comment  
+comment.tooltip=Comment       
+
+dtCreated.label=Creation date  
+dtCreated.tooltip=Creaton date       
+
+version.label=Version  
+version.tooltip=Version       
+
+updatedBy.label=Updated by  
+updatedBy.tooltip=Updated by       

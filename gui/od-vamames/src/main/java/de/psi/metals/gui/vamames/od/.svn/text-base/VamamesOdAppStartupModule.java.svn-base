@@ -1,0 +1,47 @@
+//******************************************************************
+//                                                                 
+//  PrjFrameModule.java                                               
+//  Copyright 2010 PSI AG. All rights reserved.              
+//  PSI PROPRIETARY/CONFIDENTIAL. Use is subject to license terms
+//                                                                 
+// ******************************************************************
+
+package de.psi.metals.gui.vamames.od;
+
+import de.psi.metals.gui.core.AbstractMetalsguiTopLevelModule;
+import de.psi.metals.quality.od.MetalsGuiOrderDressingStartupModule;
+import de.psi.pjf.gui.gui.auth.AuthStartupModule;
+import de.psi.pjf.gui.gui.auth.NoSecurityStartupModule;
+
+
+/**
+ * Example of project startup module.
+ * 
+ * @author created: zliu on Mar 25, 2010 6:15:59 PM
+ * @author last change: $Author$ on $Date$
+ * @version $Revision$
+ */
+public class VamamesOdAppStartupModule extends AbstractMetalsguiTopLevelModule
+{
+
+    public VamamesOdAppStartupModule()
+    {
+        addContainedModule( new MetalsGuiOrderDressingStartupModule() );
+        
+        String property = System.getProperty( "use.auth" );
+        boolean useAuth = (property == null || property.equalsIgnoreCase( Boolean.TRUE.toString() ));
+        if( useAuth )
+        {
+            addContainedModule( new AuthStartupModule() );
+        }
+        else
+        {
+            addContainedModule( new NoSecurityStartupModule() );
+        }        
+    }
+
+	@Override
+	protected void initAppMenu() {
+	}
+
+}

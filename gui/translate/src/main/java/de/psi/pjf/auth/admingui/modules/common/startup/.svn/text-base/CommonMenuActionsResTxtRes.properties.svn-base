@@ -1,0 +1,5 @@
+main.projectDependentGroup.buttontext =_Auth
+main.projectDependentGroup.tooltip=Opens the project dependent configurations
+
+main.projectIndependentGroup.buttontext =_General
+main.projectIndependentGroup.tooltip=Opens project independent configurations

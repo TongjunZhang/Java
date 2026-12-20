@@ -1,0 +1,12 @@
+pdo.label= Report Configuration
+pdo.tooltip= Assignment of distributors to reports and work places
+distributor.label=       Distributor  
+distributor.tooltip=     Distributor       
+report.label=       Report  
+report.tooltip=     Report       
+ipadr.label=       Work place  
+ipadr.tooltip=     IP address or host name of the work place; * (start) means all work places      
+collated.label=       Collated  
+collated.tooltip=     Collated       
+copies.label=       Copies  
+copies.tooltip=     Copies       

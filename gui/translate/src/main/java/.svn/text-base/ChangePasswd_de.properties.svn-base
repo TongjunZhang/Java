@@ -1,0 +1,9 @@
+
+newPassword.label  = Neues Passwort
+
+newPassword2.label = Neues Passwort best\u00E4tigen
+
+oldPassword.label = Aktuelles Passwort
+
+pdo.label   = Passwort \u00E4ndern
+pdo.tooltip = Passwort \u00E4ndern im Security-System

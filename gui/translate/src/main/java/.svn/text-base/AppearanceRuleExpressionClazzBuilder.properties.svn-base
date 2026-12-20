@@ -1,0 +1,6 @@
+pdo.label = Appearance rule expressions
+name.label = Name
+codecShort.label = Condition 
+sourceAttrName.label = Source Attribute 
+appearance.label = Appearance 
+appearance.preview.label = Preview  

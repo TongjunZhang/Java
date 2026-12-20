@@ -1,0 +1,29 @@
+#Created by JInto - www.guh-software.de
+#Mon Jun 27 13:14:47 CEST 2011
+CarrierDialogsGroup.main.buttontext=Carrier terminals
+CarrierViewType.buttontext=Carrier
+
+carrier.pickup.buttontext=Pick Up
+carrier.pickup.menutext=Pick Up
+carrier.pickup.tooltip=Picks up the selected vehicle
+
+carrier.dropoff.buttontext=Drop Off
+carrier.dropoff.menutext=Drop Off
+carrier.dropoff.tooltip=Drops off the vehicle currently connected to the carrier
+
+carrier.loccarrierview.buttontext=Location View
+carrier.loccarrierview.menutext=Location View/Carrier View
+carrier.loccarrierview.tooltip=Location View/Carrier View
+
+carrier.carrierview.buttontext=Carrier View
+carrier.carrierview.menutext=Location View/Carrier View
+carrier.carrierview.tooltip=Location View/Carrier View
+
+
+
+CarrierWorkOrdersViewType.buttontext=Work Orders
+PassiveMotViewType.buttontext=Vehicles
+
+#Exceptions Keys
+carrier.wolistpanel.no.pdo.in.panelparameter=Carrier state pdo is not in parameter list!
+carrier.statepanel.more.record=There are more than one records in {0} !

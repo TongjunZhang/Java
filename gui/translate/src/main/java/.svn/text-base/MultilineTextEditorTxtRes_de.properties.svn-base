@@ -1,0 +1,4 @@
+MultilineInputDialog.title=Abfrageausdruck editieren
+MultilineInputDialog.button.apply.text=\u00DCbernehmen
+MultilineInputDialog.button.cancel.text=Abbrechen
+MultilineTextEditor.action.edit.tooltip=Text-Editor \u00F6ffnen

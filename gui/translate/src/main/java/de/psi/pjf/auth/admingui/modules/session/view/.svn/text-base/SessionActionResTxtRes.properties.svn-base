@@ -1,0 +1,4 @@
+action.killSession.buttontext =Kill session
+action.killSession.tooltip=Kills the session
+action.sendMessage.buttontext =Send message
+action.sendMessage.tooltip=Sends a message

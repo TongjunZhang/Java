@@ -1,0 +1,4 @@
+pdo.label=         PDO
+pdo.tooltip=       List of PDOs for which metadata classes will be created
+fqn.label=         FQN
+fqn.tooltip=       FQN string for which metadata classes will be created

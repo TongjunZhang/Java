@@ -1,0 +1,7 @@
+pdo.label = Appearance
+id.label = Key
+forecolorid.label = Forecolor
+backcolorid.label = Backcolor
+preview.label = Preview
+global.label = Global appearance 
+texts.label = Appearance Text

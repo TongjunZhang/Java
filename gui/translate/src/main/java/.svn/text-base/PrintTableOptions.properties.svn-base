@@ -1,0 +1,26 @@
+
+columnTitleFont.label   = Column title font
+columnTitleFont.tooltip = Column title font
+
+dataFont.label   = Data font
+dataFont.tooltip = Data font
+
+direction.label        = direction
+direction.tooltip      = direction
+
+directionLabel.label   = Direction
+directionLabel.tooltip = Direction
+
+firstHeaderlineFont.label   = First page header font
+firstHeaderlineFont.tooltip = First page header font
+
+footerFont.label   = Footer font
+footerFont.tooltip = Footer font
+
+othersHeaderlineFont.label   = Other pages header font
+othersHeaderlineFont.tooltip = Other pages header font
+
+pageFormat.label   = Page format
+pageFormat.tooltip = Page format
+
+pdo.label = Table printing options

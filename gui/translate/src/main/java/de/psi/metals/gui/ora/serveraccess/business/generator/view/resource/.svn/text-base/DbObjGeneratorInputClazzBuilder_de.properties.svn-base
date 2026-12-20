@@ -1,0 +1,14 @@
+
+databaseObjects.label   = Zu generierende Objekte
+databaseObjects.tooltip = Liste der Objekte f\u00FCr die Code generiert werden soll
+
+generateController.label   = Controller generieren?
+generateController.tooltip = Sollen die Controller anhand des Businesses mit generiert werden?
+
+pdo.label   = Generierung von Datenbank-Objekten
+pdo.tooltip = Generierung von Datenbank-Objekten wie PL/SQL stubs and (Oracle) Datentypen
+
+pod.tooltip = Generierung von Datenbank-Objekten wie PL/SQL stubs and (Oracle) Datentypen
+
+targetDir.label   = Zielverzeichnis
+targetDir.tooltip = Verzeichnis f\u00FCr den generierten Code

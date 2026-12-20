@@ -1,0 +1,103 @@
+
+--\ TODO = this should go to psigui
+
+--TODO\ 18.02.2012\ TChrzan = PATCH for COM-GUI-1942/FRM-BTGUI-741 repair the configuration of the print preview
+
+--TODO\ 22.06.2012\ JLippke = Patch for COM-GUI-2068 (FRM-BTGUI-860): Don't disable buttons on wait mode. 
+
+action.waitmode.enabled.err = Es gibt bereits eine laufende Transaktion f\u00FCr diesen Dialog.
+
+appMenuTreeConfig.file.readException       = Fehler beim Lesen vom Applikation-Men\u00FCbaum
+appMenuTreeConfig.file.writeException      = Fehler beim Schreiben vom Applikation-Men\u00FCbaum
+appMenuTreeConfig.startExporter.buttontext = Export Applikation-Men\u00FCbaum
+
+appearance.createProfile.buttontext                    = Erzeuge Darstellungs-Profil
+appearance.customize.buttontext                        = Darstellungs-Profil konfigurieren
+appearance.loadDefault.buttontext                      = Lade das Default Darstellungs-Profil
+appearance.loadProfile.buttontext                      = Lade Darstellungs-Profil
+appearance.manageProfile.buttontext                    = Verwalte Darstellungs-Profil
+appearance.persistor.deserialize.BackingStoreException = Erzeugen von Darstellungsregeln via Preferences scheiterte.
+appearance.profilesMenu.buttontext                     = Darstellungs-Profile
+appearance.saveDefault.buttontext                      = Speicher das Default Darstellungs-Profil
+appearance.saveProfile.buttontext                      = Speicher Darstellungs-Profil
+appearance.text                                        = Darstellung
+
+auth.useappearanceprofile.comment = Gibt an, ob der Benutzer Darstellungsregeln nutzen darf.
+auth.useappearanceprofile.name    = Nutze Darstellungs-Profil
+
+common.cancelEditingConfirmMsg = Daten haben sich ge\u00E4ndert, wollen Sie Ihre \u00C4nderungen verwerfen?
+
+crypto.encryptdlg.ConfigurationException   = Konfigurationdatei {0} ist ung\u00FCltig.
+crypto.encryptdlg.InvalidSelectedFileMsg   = Keine Datei ausgew\u00E4hlt.
+crypto.encryptdlg.InvalidSelectedFileTitle = Fehler
+crypto.encryptdlg.confirmEncryptMsg        = Wollen Sie die Datei encrypten [{0}], die alte Datei wird \u00FCberschrieben?
+
+#dbobjgen.fillDbObjects.buttontext  = _Prefill list from DB
+#dbobjgen.fillDbObjects.tooltip     = Fills the list by searching the database for database objects
+ctrlgen.startGenerator.buttontext = Generate _controller stubs
+ctrlgen.startGenerator.tootip     = Generation of stubs for business controllers
+
+dataaccess.hibernate.cachemapping.FileIoException = Cache Datei {0} zum Tmp-Ordner scheiterte, kann Datei nicht schreiben.
+
+dd.cachemodel.FileIoException       = Cache Datei {0} zum Tmp-Ordner scheiterte, kann Datei nicht schreiben.
+dd.cachemodel.FileNotFoundException = Cache Datei {0} zum Tmp-Ordner scheiterte, kann Datei nicht erzeugen.
+dd.view.mainframe.confirmRefreshMsg = Wollen Sie die Meta-Daten neu laden? \nAlle ge\u00F6ffneten Fenster werden geschlossen.
+
+#DATATYPE = Data type
+#PLSQL    = PL/SQL
+global.editGroup.buttontext = Bearbeiten
+global.editGroup.menutext   = Bearbeiten
+global.editGroup.tooltip    = Bearbeiten Operationen
+global.no                   = Nein
+global.no.buttontext        = Nein
+global.yes                  = Ja
+global.yes.buttontext       = Ja
+
+main.administration.buttontext = _Administration
+main.dblogin.buttontext        = _Neu verbinden
+main.dblogin.tooltip           = _Neu verbinden
+
+print.PrintTableOptionsPanel.Fonts        = Fonts
+print.PrintTableOptionsPanel.PageSettings = Seiteneinstellungen
+
+ruleExpression.expression.text = Ausdrucksregel
+
+ruleExpressionList.text = Ausdrucksregel in Darstellungsregel
+
+ruleList.text = Darstellungsregel in Schema
+
+selectAll.deselectbuttontext = Alles abw\u00E4hlen
+selectAll.deselectmenutext   = Alles abw\u00E4hlen
+selectAll.deselecttooltip    = Alle Eintr\u00E4ge in der Liste abw\u00E4hlen 
+selectAll.selectbuttontext   = Alles ausw\u00E4hlen
+selectAll.selectmenutext     = Alles ausw\u00E4hlen
+selectAll.selecttooltip      = Alle Eintr\u00E4ge in der Liste ausw\u00E4hlen
+
+serveraccess.dbmodule.CannotOpenException                 = Kann Datenmodul nicht \u00F6ffnen {0} \nGrund: {1}
+serveraccess.dbmodule.NotOpenedException                  = Datenmodul {0} ist nicht ge\u00F6ffnet.
+serveraccess.dbmodule.getConnectionFromDataSourceFailed   = Kann Datenverbindung nicht \u00F6ffnen: {0}
+serveraccess.dbmodule.initDataSourceConnectionCacheFailed = Kann Datenquelle nicht erzeugen: {0}
+serveraccess.dbsourcecfg.InvalidConfiguration             = Databank-Konfiguration {0} ist ung\u00FCltig!
+serveraccess.dbsourcemgr.NotOpenedException               = Transaktion kann nicht gestartet werden, weil {0}/{1}(db source/db module) nicht ge\u00F6ffnet ist!
+serveraccess.guimode.maintenanceMode.noAutorefresh        = Wartungsmodus: Autorefresh ist abgeschaltet.
+serveraccess.guimode.maintenanceMode.terminatMetalsgui    = Beende MetalsGui...
+serveraccess.guimode.maintenanceMode.transactionBlocked   = Wartungsmodus: Alle DB Transaktionen gestoppt. Bitte warten.
+serveraccess.view.mainframe.confirmReconnectMsg           = Wollen Sie wirklich neu verbinden? \nAlle ge\u00F6ffneten Fenster werden geschlossen.
+serveraccess.view.seperator.Database                      = Datenbank
+
+showsqlpanel.title.text = Letztes ausgef\u00FChrtes SQL
+
+startViewCopy.buttontext = Start _Kopieren
+startViewCopy.tooltip    = Startet das aktuelle Fenster in einem separaten nicht modalen Fenster.
+
+system.encrypt.buttontext = _Eigenschaften verschl\u00FCsseln
+system.encrypt.tooltip    = Eigenschaften verschl\u00FCsseln
+
+table.customizeAggregation.buttontext = Aggregation konfigurieren
+table.popup.generic.filechooser       = *.{0} Datei
+
+util.velocitygenerator.FlushCloseOutputFileExcpetion = Fehler beim Lesen/Schliessen einer Datei[{0}]
+util.velocitygenerator.OutputFileException           = Fehler beim Schreiben in Datei [{0}]
+
+viewInfo.buttontext = _View Info
+viewInfo.tooltip    = Zeigt technische Informationen \u00FCber das ausgew\u00E4hlte Fenster.

@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Bundle-SymbolicName: pda-vamames
+Bundle-Name: Metalsgui PDA Applikation
+Bundle-Activator: de.psi.metals.gui.vamames.pda.VamamesPdaAppActivator
+Require-Bundle: metalsgui-pespda
+Bundle-StartLevel: 199

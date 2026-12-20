@@ -1,0 +1,25 @@
+
+err.crud.nothingToDelete        = Das zu l\u00F6schende Objekt wurde nicht gefunden.
+err.crud.optimisticLock         = Das Objekt wurde in einer anderen Transaktion ge\u00E4ndert. Bitte aktualisieren sie die Daten und versuchen es noch mal.
+err.factoryDefaults.noEntry     = Keine Anwendungsvorgabe f\u00FCr Namen 
+err.factoryDefaults.saveDevMode = Factory defautls kann man nur in Developermodus speichern.
+err.security.logoutFailed		= Fehler bei Abmeldung
+err.security.3logonFailed       = Drei Loginversuche fehlgeschlagen - Zugriff verweigert
+err.security.authenticationConfigFailed = Fehler beim Übernehmen der Konfiguration von AUTH.
+err.splashScreen.timeout        = Der Vorgang dauert zu lange. \r\nWahrscheinlich wurde zwischenzeitlich der (DB)Server heruntergefahren,\r\noder das Netzwerk ist ausgefallen.\r\nDer Start wird abgebrochen.
+
+err.genericFactory.classNull = Class name cannot be null [To Translate].
+err.jms.jndiFailed = Problem with JNDI API [To Translate].
+err.dce.dbmsAlertFailed = Sending DBMS alert failed [To Translate].
+
+eventnotification.exception.dbms.receive = Problem with DBMS_ALERT Receiver [To Translate]
+eventnotification.exception.dbms.stop    = Problem with "stop" DBMS_ALERT sending [To Translate]
+
+msg.pleaseWait             = Bitte warten...
+msg.splash.init            = Initialisierungsphase, Modul {0}...
+msg.splash.objRegistryInit = Initialisierung der registrierten Objekte
+msg.splash.postInit        = Postinitialisierungsphase, Modul {0}...
+msg.splash.wire            = Registrierung der Objekte aus dem Modul {0}...
+msg.startApplication       = Die Anwendung wird gestartet...
+
+txt.warning = Warnung

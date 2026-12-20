@@ -1,0 +1,10 @@
+
+pdo.label = Alerts
+
+message.label = Message
+
+name.label = Name
+
+sendTime.label = Send time
+
+severity.label = Severity

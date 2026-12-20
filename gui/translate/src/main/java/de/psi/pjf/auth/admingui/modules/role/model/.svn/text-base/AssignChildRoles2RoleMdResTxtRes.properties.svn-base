@@ -1,0 +1,59 @@
+dto.label=Assign child roles
+dto.tooltip=Assign child roles
+
+comments.label=Comments  
+comments.tooltip=Comments       
+
+roleType.label=Role type  
+roleType.tooltip=Role type       
+
+updatedBy.label=Updated by  
+updatedBy.tooltip=Updated by       
+
+boundPermissions.label=Bound permissions  
+boundPermissions.tooltip=Bound permissions       
+
+childRoles.label=Assigned child roles  
+childRoles.tooltip=Assigned child roles       
+
+createdBy.label=Created by  
+createdBy.tooltip=Created by       
+
+valid.label= Valid  
+valid.tooltip=Valid       
+
+roleId.label=Role id  
+roleId.tooltip=Role id       
+
+dtCreated.label=Creation date  
+dtCreated.tooltip=Creation date       
+
+atomic.label=Atomic  
+atomic.tooltip=Atomic       
+
+version.label=Version  
+version.tooltip=Version       
+
+dtUpdated.label=Date of last update  
+dtUpdated.tooltip=Date of last update       
+
+mandators.label=Mandators  
+mandators.tooltip=Mandators       
+
+projectId.label=Project id  
+projectId.tooltip=Project id       
+
+workplaces.label=Assigned workplaces  
+workplaces.tooltip=Assigned workplaces       
+
+users.label=Assigned users  
+users.tooltip=Assigned users       
+
+trackingSupport.label=Tracking support  
+trackingSupport.tooltip=Tracking support       
+
+environments.label=Assigned environments  
+environments.tooltip=Assigned environments       
+
+name.label=Name  
+name.tooltip=Name

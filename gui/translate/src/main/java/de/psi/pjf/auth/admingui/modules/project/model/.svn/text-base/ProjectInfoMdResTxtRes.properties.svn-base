@@ -1,0 +1,14 @@
+comment.label   =Comment  
+comment.tooltip =Comment  
+
+dto.label   =Projects
+dto.tooltip =Projects
+
+name.label   =Project name  
+name.tooltip =Project name  
+
+projectId.label   =Project id  
+projectId.tooltip =Project id  
+
+valid.label   =Valid  
+valid.tooltip =Valid  

@@ -1,0 +1,14 @@
+#--------- View titles ------------------------
+
+finalUsageMenuGroup.main.buttontext = Final Quality Decision
+FinalUsageViewType.buttontext = Final Quality Decision
+
+#--------- Action texts ------------------------
+
+collectResults.buttontext = Collect Results
+collectResults.menutext = Collect Results
+collectResults.tooltip = Collect Results
+
+finalAccept.buttontext = Final Acceptance
+finalAccept.menutext = Final Acceptance
+finalAccept.tooltip = Final Acceptance

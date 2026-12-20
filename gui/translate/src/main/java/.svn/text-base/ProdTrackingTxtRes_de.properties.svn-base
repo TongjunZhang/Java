@@ -1,0 +1,118 @@
+
+DowntimesMdViewType.buttontext = Stillst\u00E4nde MD
+
+GeneralValuesViewType.buttontext = Allgemeine Werte MD
+
+JournalViewType.buttontext = Production Journal
+
+LineProductionAppMenuViewType.buttontext = Line Prod Menu conf.
+
+LineProductionBAViewType.buttontext = Line Prod
+
+LineProductionBIAViewType.buttontext = Line Prod
+
+MG.SHOW_ALL.NAME             = Zeige alle folgenden Knoten
+MG.graphic.label.defect      = Fehler
+MG.graphic.label.descendant  = Kinder
+MG.graphic.label.measurement = Messw.
+
+MatEventsOvvViewTemplate.title.text = Material Ereignisse \u00DCbersicht
+
+MatEventsOvvViewType.buttontext = Material Ereignis
+
+MatGenealogyView.title.text = Genealogy
+
+OPEVENTCANCELACTION.buttontext = Ereignis abbrechen
+OPEVENTCANCELACTION.menutext   = Ereignis abbrechen
+OPEVENTCANCELACTION.tooltip    = Ereignis abbrechen
+
+OPEVENTMODIFYACTION.buttontext = Ereignis \u00E4ndern
+OPEVENTMODIFYACTION.menutext   = Ereignis \u00E4ndern
+OPEVENTMODIFYACTION.tooltip    = Ereignis \u00E4ndern
+
+OPEVENTREBOOKACTION.buttontext = Rebook
+OPEVENTREBOOKACTION.menutext   = Rebook
+OPEVENTREBOOKACTION.tooltip    = Rebook Event
+
+OPEVENTSHOWACTION.buttontext = Ereignis anzeigen
+OPEVENTSHOWACTION.menutext   = Ereignis anzeigen
+OPEVENTSHOWACTION.tooltip    = Ereignis anzeigen
+
+OpEventDelegateViewTemplate.title.text = Ereignisdetails
+
+OpEventSummaryViewTemplate.title.text = Zusammenfassung
+
+OpEventViewType.buttontext = Korrektur
+
+PJUPDATE.buttontext = Update
+
+ProdTrackingMdAreaOvvViewType.buttontext = Bereich \u00DCbersicht
+
+ProdTrackingMdSublineOvvViewType.buttontext = Subanlage \u00DCbersicht
+
+ProductionTrackingMdLineOvvViewType.buttontext = Anlage \u00DCbersicht
+
+ProductionTrackingMdStepViewType.buttontext = Arbeitsgangtypen
+
+ProductionTrackingMdViewType.buttontext = Produktion MD
+
+ShiftCancelViewType.buttontext = Abbrechen
+
+ShiftLogonViewType.buttontext = Anmelden
+
+ShiftLogoutViewType.buttontext = Abmelden
+
+downtimes.WantJoining_.question = Wollen Sie wirklich die {0} ausgew\u00E4hlten Reihen zu einer zusammenf\u00FCgen?
+downtimes.begin.buttontext      = Start
+downtimes.begin.menutext        = Neuen Stillstand beginnen
+downtimes.begin.tooltip         = Stillstand einer Anlage spezifizieren
+downtimes.cancel                = Cancel last downtime
+downtimes.cancel.buttontext     = Letzten abbrechen
+downtimes.cancel.menuText       = Letzten Stillstand abbrechen
+downtimes.cancel.tooltip        = Bricht den zuletzt spezifizierten Stillstand ab
+downtimes.delete.buttontext     = L\u00F6schen
+downtimes.delete.menutext       = Stillstand l\u00F6schen
+downtimes.delete.tooltip        = Ausgew\u00E4hlten Stillstand l\u00F6schen
+downtimes.end.buttontext        = Ende
+downtimes.end.menutext          = Stillstandende
+downtimes.end.tooltip           = Das Ende eines Anlagenstillstandes spezifizieren
+downtimes.join.buttontext       = Zusammenf\u00FChren
+downtimes.join.menutext         = F\u00FChrt mehrere Stillst\u00E4nde zusammen
+downtimes.join.tooltip          = F\u00FChrt mehrere Stillst\u00E4nde zusammen
+downtimes.modify.buttontext     = Modifizieren
+downtimes.modify.menutext       = Stillstand modifizieren
+downtimes.modify.tooltip        = Einen Stillstand modifizieren
+
+downtimsMD.delete.class  = Kindklasse oder Darstellungstexteintr\u00E4ge gefunden. L\u00F6schen verboten.
+downtimsMD.delete.class1 = L\u00F6schen des Anlagenzeitklassenursprungs verboten.
+
+linecategoryview.name = Anlagenkategorie \u00DCbersicht
+
+lineview.name = Line Overview
+
+matevents.cancel.buttontext = Abbrechen
+matevents.cancel.menutext   = Abbrechen
+matevents.cancel.question   = Wollen Sie wirklich die folgenden Materialereignisse abbrechen?
+matevents.cancel.title.text = Material Ereignis abbrechen
+matevents.cancel.tooltip    = Materialereignis abbrechen
+
+posteptypecategoryview.name = Arbeitsgangtyp-Kategorie \u00DCbersicht
+
+pt.LineProductionGroup.buttontext = Line Production
+pt.mainMenuGroup.buttontext       = Produktionsverfolgung
+pt.masterDataGroup.buttontext     = Master Data
+
+shift.cancel.buttontext = Abbrechen
+shift.cancel.menutext   = Schicht abbrechen
+shift.cancel.tooltip    = Die Schicht abbrechen
+shift.logon.buttontext  = Anmelden
+shift.logon.menutext    = Schicht anmelden
+shift.logon.tooltip     = Eine Schicht anmelden
+shift.logout.buttontext = Abmelden
+shift.logout.menutext   = Schicht abmelden
+shift.logout.tooltip    = Eine Schicht abmelden
+
+to.validation.selection.downtime.end = Bitte w\u00E4hlen Sie nur eine Anlagenzeit ohne Endzeit aus.
+to.validation.selection.shift.cancel = Bitte w\u00E4hlen Sie nur eine nicht abgebrochene Schicht.
+to.validation.selection.shift.logon  = Die ausgew\u00E4hlte Produktionsanlage kann die Anmeldeoperationen nicht durchf\u00FChren.
+to.validation.selection.shift.logout = Die ausgew\u00E4hlte Produktionsanlage kann die Abmeldeoperation nicht durchf\u00FChren.

@@ -1,0 +1,15 @@
+
+aenddatum.label   = \u00C4nderungszeitpunkt
+aenddatum.tooltip = aenddatum       
+
+aenderer.label   = \u00C4nderer
+aenderer.tooltip = Benutzer, der die letzte \u00C4nderung durchgef\u00FChrt hatte
+
+erstelldatum.label   = Erstellzeitpunkt
+erstelldatum.tooltip = Zeitpunkt wenn das Objekt erstellt wurde
+
+ersteller.label   = Ersteller
+ersteller.tooltip = Benutzer, der das Objekt erstellt hatte
+
+updatezaehler.label   = Udatez\u00E4hler
+updatezaehler.tooltip = Updatez\u00E4hler f\u00FCr das optimistische Locking.

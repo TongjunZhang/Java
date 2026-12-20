@@ -1,0 +1,12 @@
+pdo.label= Bericht Konfiguration
+pdo.tooltip= Zuweisung von Verteiler zu Berichten und Arbeitsplätze
+distributor.label=       Verteiler  
+distributor.tooltip=     Verteiler       
+report.label=       Bericht  
+report.tooltip=     Bericht       
+ipadr.label=       Arbeitsplatz  
+ipadr.tooltip=     IP Adresse oder Computername von dem Arbeitsplatz; * (Stern) heisst alle Arbeitsplätze      
+collated.label=       kollationiert  
+collated.tooltip=     kollationiert       
+copies.label=       Kopien  
+copies.tooltip=     Kopien       

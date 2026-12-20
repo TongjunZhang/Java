@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
+
+<!--
+ This log4j configuration allows to filter the output stringwise. This is usually useful to filter out the
+ output of the check server timer, which comes constantly. 
+ -->
+<log4j:configuration xmlns:log4j='http://jakarta.apache.org/log4j/'>
+
+  <appender name="CONSOLE"
+            class="org.apache.log4j.ConsoleAppender">
+    <param name="Threshold" value="TRACE"/>
+    <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%6r [%p] [%t] [%c{1}] - %m%n"/>
+    </layout>	   
+   	<!--  filter class="de.psi.pjf.gui.base.basic.util.ThreadLoggingFilter">
+   		<param name="exclusionPattern" value="checkServerTimeTimer"/>
+   	</filter-->
+     
+  </appender>
+  
+  <appender name="ContextSocket"
+            class="de.psi.metals.gui.core.log.PSIGuiSocketAppender">
+    <param name="Threshold" value="DEBUG"/>
+    <param name="RemoteHost" value="ssabmob-app.psi-bt.de"/>
+    <param name="Port" value="4560"/>
+    <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%6r [%p] [%t] [%c{1}] - %m%n"/>
+    </layout>	   
+   	<filter class="de.psi.metals.gui.core.log.PSIGuiSocketFilter">
+   		<!-- param name="exclusionPattern4Host" value="" -->
+   		<!-- param name="exclusionPattern4User" value="" -->
+   		<param name="inclusionPattern4Host" value="MT-BLN-.*" />
+   		<param name="inclusionPattern4User" value="TGalley" />   		
+   	</filter>
+  </appender>
+  
+  <logger name="com">
+  	<level value="info"/>
+  </logger>
+
+  <logger name="de">
+  	<level value="debug"/>
+  </logger>
+
+  <logger name="org">
+  	<level value="info"/>
+  </logger>
+
+  <logger name="org.hibernate">
+  	<level value="warn"/>
+  </logger>
+
+  <logger name="de.psi.pjf.mda.metamodel.repository.impl">
+    <level value="info"/>
+  </logger>
+
+  <logger name="de.psi.pjf.util.builder">
+    <level value="info"/>
+  </logger>
+
+
+  <logger name="de.psi.pjf.kernel.osgi.impl">
+    <level value="info"/>
+  </logger>
+    
+  <root>
+    <level value ="debug"/>
+    <appender-ref ref="CONSOLE"/>
+    <!--  <appender-ref ref="ContextSocket" /> -->
+  </root>  
+</log4j:configuration>

@@ -1,0 +1,4 @@
+MultilineInputDialog.title=Edit query expression
+MultilineInputDialog.button.apply.text=Apply
+MultilineInputDialog.button.cancel.text=Cancel
+MultilineTextEditor.action.edit.tooltip=Open text editor

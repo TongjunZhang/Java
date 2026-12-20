@@ -1,0 +1,19 @@
+
+authclient.importfailed = Import failed: Message {0} line/column {1}/{2}.
+authclient.loginfailed  = \u767B\u5F55\u5931\u8D25: {0}.
+
+authloginexception.reason.invalidmandator  = Invalid mandator
+authloginexception.reason.invalidproject   = Invalid project
+authloginexception.reason.invalidworkplace = Invalid workplace
+authloginexception.reason.logindenied      = \u767B\u5F55\u88AB\u62D2\u7EDD
+
+callback.prompt.mandatorid  = mandator
+callback.prompt.newpwd      = \u65B0\u5BC6\u7801
+callback.prompt.password    = \u5BC6\u7801
+callback.prompt.repeat      = \u91CD\u65B0\u5F55\u5165\u65B0\u5BC6\u7801
+callback.prompt.userid      = \u7528\u6237\u53F7
+callback.prompt.workplaceid = \u673A\u7EC4
+
+noPwd = No password specified.
+
+noUser = No user specified.

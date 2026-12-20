@@ -1,0 +1,18 @@
+dto.label=Permission
+dto.tooltip=Permission
+
+id.label=Id  
+id.tooltip=Id       
+
+permissionContext.label=Context  
+permissionContext.tooltip=Permission context is an application object grouping its permissions
+
+permissionContext.permissionContextType.label=Context type  
+permissionContext.permissionContextType.tooltip=Permission context type grouping the permission contexts
+
+name.label=Name  
+name.tooltip=Name           
+
+comments.label=Comments  
+comments.tooltip=Comments       
+  

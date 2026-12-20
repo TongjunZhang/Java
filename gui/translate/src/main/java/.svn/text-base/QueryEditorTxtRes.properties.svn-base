@@ -1,0 +1,7 @@
+propertygroup.common.text=Common
+propertygroup.common.tooltip=Common properties
+propertygroup.query.text=Query
+propertygroup.query.tooltip=Query configuration
+query_editor.label=Query Editor
+query.empty.column.name=new
+navigationtree.label=Navigable entity attributes:

@@ -1,0 +1,4 @@
+#Created by JInto - www.guh-software.de
+#Mon Jun 27 13:14:47 CEST 2011
+yardbirdview.validation.ni.access.create.pallet.req=Action is only available for stop locations where MoTs can be registered.
+yardbirdview.validation.pilecorrection=Pile correction screen is not available for the selected location type.

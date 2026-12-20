@@ -1,0 +1,6 @@
+pdo.label = Appearance Rules
+#attrName.label = Source attribute
+#targetAttrName.label = Target attribute
+expressions.label = Expressions
+sourceAttrPdo.label = Source Attribute
+targetAttrPdo.label = Target Attribute

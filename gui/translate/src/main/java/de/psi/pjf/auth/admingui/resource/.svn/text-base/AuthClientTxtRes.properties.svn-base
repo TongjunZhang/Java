@@ -1,0 +1,15 @@
+# The resouce names should be built of subnames divided by dot following the principle from
+# general to concrete: <function>.<subfuncion...>.<txt|msg|err>.<key>
+# Example: global.txt.ok or global.ok.buttontext
+
+RoleType.Allowed=Allowed
+RoleType.Forbidden=Forbidden
+RoleType.Unknown =Unknown
+common.profile.err.couldNotLoad =Application profile could not be loaded: {0}
+common.profile.err.couldNotSave =Application profile could not be saved: {0}
+authClient.login.err.loginFailed=Login failed:{0}
+authClient.login.err.invalidProject=Invalid project
+authClient.login.err.invalidMandator =Invalid mandator
+authClient.login.err.invalidWorkplace =Invalid workplace
+authClient.login.err.loginDenied =Invalid user or password
+err.passwd.notEqual=Entered passwords are not the same

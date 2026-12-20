@@ -1,0 +1,9 @@
+#Developer tools - don't translate
+pdo.label=Generate DD model
+pdo.tooltip=Generation DD model include model ID and FQNs
+targetDir.label=Target directory
+targetDir.tooltip=Directory for the generated code
+packageName.label=Package name
+packageName.tooltip=Package name for the generated class
+models.label=Models to generate
+models.tooltip=Specify the models for which the code should be generated

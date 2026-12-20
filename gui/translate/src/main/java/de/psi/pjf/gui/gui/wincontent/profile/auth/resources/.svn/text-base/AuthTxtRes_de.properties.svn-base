@@ -1,0 +1,4 @@
+auth.administerprofile.comment = Profile administrieren
+auth.administerprofile.name    = Profile administrieren
+auth.exportprofile.comment = Profile exportieren
+auth.exportprofile.name    = Profile exportieren

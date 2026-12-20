@@ -1,0 +1,25 @@
+
+err.crud.nothingToDelete        = The object to delete  was not found.
+err.crud.optimisticLock         = The object  was changed by another transation. Refresh the data and try again.
+err.factoryDefaults.noEntry     = No factory defaults for name:
+err.factoryDefaults.saveDevMode = Factory defaults can only be saved in developer mode.
+err.security.logoutFailed		= Error while logout
+err.security.3logonFailed       = Attempted to login more than 3 times - ACCESS DENIED
+err.security.authenticationConfigFailed = Problem with setting authentication config file.
+err.splashScreen.timeout        = The operation consumes too much time.\r\nProbably the server is down or the network does not work.\r\nApplication's start will be aborted.
+
+err.genericFactory.classNull = Class name cannot be null.
+err.jms.jndiFailed = Problem with JNDI API.
+err.dce.dbmsAlertFailed = Sending DBMS alert failed.
+
+eventnotification.exception.dbms.receive = Problem with DBMS_ALERT Receiver
+eventnotification.exception.dbms.stop    = Problem with "stop" DBMS_ALERT sending
+
+msg.pleaseWait             = Please wait...
+msg.splash.init            = Initialisation phase, module {0}...
+msg.splash.objRegistryInit = Initialization of registered objects...
+msg.splash.postInit        = Post initialisation phase, module {0}...
+msg.splash.wire            = Registering objects from module {0}...
+msg.startApplication       = Application is starting...
+
+txt.warning = Warning

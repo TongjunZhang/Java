@@ -1,0 +1,76 @@
+
+YardGraphicViewType.buttontext = Yard Graphic
+
+pilesideview.buttontext = Pile Side View
+
+shopfloorMonMenuGroup.main.buttontext = Shopfloor Monitoring
+
+# belongs to YardBirdView
+yardbirdview.buttontext = Yard Bird View
+
+# belongs to YardGraphicView
+yardgraphicview.buttontext = Yard Graphic
+
+# belongs to YardSideView
+yardsideview.buttontext = Yard Side View
+
+# belongs to bird view in crane, carrier and 3D
+YardBirdViewType.buttontext = Yard Graphic
+
+yb.create.pallets.buttontext                         = Create pallet request...
+yb.create.pallets.menutext                           = Create pallet request...
+yb.create.pallets.panel.title                        = Create pallet request...
+yb.create.pallets.request.selectconstr               = or select MoT specification
+yb.create.pallets.request.selectmot                  = Select MoT
+yb.create.pallets.request.selectmottype              = or Select MoT type
+yb.create.pallets.request.warning.no.selected.constr = You have to select a Means of Transport specification 
+yb.create.pallets.request.warning.no.selected.mot    = You have to select a Means of Transport 
+yb.create.pallets.request.warning.no.selected.type   = You have to select a Means of Transport type
+yb.create.pallets.tooltip                            = Create pallet request...
+yb.setYardLock.buttontext                            = Set yard lock...
+yb.setYardLock.menutext                              = Set yard lock...
+yb.setYardLock.panel.title                           = Set yard lock...
+yb.setYardLock.tooltip                               = Set yard lock...
+yb.gotoYardLayout.buttontext                            = Yard Layout
+yb.gotoYardLayout.menutext                              = Yard Layout
+yb.gotoYardLayout.tooltip                               = Yard Layout
+yb.showCoordinates.buttontext                        = X/Y
+yb.showCoordinates.menutext                          = X/Y
+yb.showCoordinates.tooltip                           = Show Coordinates X/Y
+zoom.buttontext         = Zoom
+zoom.default.buttontext = Def. Zoom
+zoom.default.menutext   = Default Zoom
+zoom.default.tooltip    = Restores the configured default zoom 
+zoom.in.buttontext      = Zoom in
+zoom.in.menutext        = Zoom in
+zoom.in.tooltip         = Increases the zoom factor
+zoom.menutext           = Zoom
+zoom.out.buttontext     = Zoom out
+zoom.out.menutext       = Zoom out
+zoom.out.tooltip        = Decreases the zoom factor
+zoom.sel.buttontext     = Sel. Zoom
+zoom.sel.menutext       = Sel. Zoom
+zoom.sel.tooltip        = Selects zoom area without changing zoom factor
+zoom.tooltip            = Zoom
+
+goto.container.content.buttontext=Show Container Content
+goto.container.content.menutext=Show Container Content
+goto.container.content.tooltip=Shows the content of the container
+
+#belongs to 3D yard view
+YardBirdViewType.3D.buttontext = 3D Yard (Test)
+y3d.crane.control.title.text = Crane Control
+
+y3d.set.default.camera.buttontext = Default Camera
+y3d.crane.move.left.buttontext = Left
+y3d.crane.move.right.buttontext = Right
+y3d.crane.move.forward.buttontext = Forward
+y3d.crane.move.back.buttontext = Back
+y3d.crane.control.open.buttontext = Crane Controller
+
+#side view
+scalegroup.sideview.buttontext=Scaling
+scalegroup.sideview.menutext=Scaling
+scale.sideview.buttontext=Scale
+scale.sideview.menutext=Scale
+scale.sideview.tooltip=scales the presentation of the thickness of the displayed material (not for round material)

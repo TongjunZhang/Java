@@ -1,0 +1,17 @@
+action.roleAssignment.buttontext =Role assignment
+action.roleAssignment.tooltip=Control the child role assignments to the selected role
+
+action.userAssignment.buttontext =User assignment
+action.userAssignment.tooltip=Control the user assignments to the selected role
+
+action.workplaceAssignment.buttontext =Workplace assignment
+action.workplaceAssignment.tooltip=Control the workpalce assignments to the selected role
+
+action.environmentAssignment.buttontext =Environment assignment
+action.environmentAssignment.tooltip=Control the environment assignments to the selected role
+
+action.permissionAssignment.buttontext =Permission assignment
+action.permissionAssignment.tooltip=Control the permission assignments to the selected role
+
+action.mandatorAssignment.buttontext =Mandator assignment
+action.mandatorAssignment.tooltip=Control the mandator assignments to the selected role

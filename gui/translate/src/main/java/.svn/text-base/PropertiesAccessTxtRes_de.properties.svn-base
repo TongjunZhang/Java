@@ -1,0 +1,20 @@
+
+accessor.error.return.value = <Fehler>
+
+descriptor.metatype.label                 = Metatyp
+descriptor.metatype.tooltip               = Metatyp
+descriptor.name.label                     = Name
+descriptor.name.tooltip                   = Name
+descriptor.parent.types.label             = Supertypen
+descriptor.parent.types.tooltip           = Supertypen
+descriptor.presentation_pid.label         = Komponente
+descriptor.presentation_pid.tooltip       = Darstellungskomponente (Renderer/Editor)
+descriptor.presentation_variant.label     = Variante
+descriptor.presentation_variant.tooltip   = Darstellungsvariante
+descriptor.referenced.stereotypes.label   = Ref. Stereotypen
+descriptor.referenced.stereotypes.tooltip = Referenzierte Stereotypen
+descriptor.referenced.type.label          = Ref. Typ
+descriptor.referenced.type.tooltip        = Referenzierter Typ
+
+no.parent.type.text = Super types
+no.stereotypes.text = Ref. Stereotypen

@@ -1,0 +1,9 @@
+
+pdo.label   = Change password
+pdo.tooltip = Change password in the system's security
+
+newPassword.label  = New password
+
+newPassword2.label = Re type new password
+
+oldPassword.label = Current password

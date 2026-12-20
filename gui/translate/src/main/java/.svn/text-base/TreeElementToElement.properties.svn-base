@@ -1,0 +1,12 @@
+pdo.label=Element to element
+pdo.tooltip=Element to element
+treeElementByIdElParent.label=Parent element id
+treeElementByIdElParent.tooltip=Parent element id
+initFlag.label=Initialize flag
+initFlag.tooltip=Initialize this element when parent node was opened
+treeElementByIdElChild.label=Element id
+treeElementByIdElChild.tooltip=Element id
+id.label=Id  
+id.tooltip=Id       
+orderNr.label=Order nr
+orderNr.tooltip=Order nr

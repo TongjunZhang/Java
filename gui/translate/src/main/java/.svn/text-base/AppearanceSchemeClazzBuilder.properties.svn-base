@@ -1,0 +1,4 @@
+pdo.label = Appearance Scheme
+name.label = Name
+pdoFqn.label = Presentation Data Object
+rules.label = Rules

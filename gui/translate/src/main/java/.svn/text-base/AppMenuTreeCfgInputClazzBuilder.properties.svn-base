@@ -1,0 +1,7 @@
+# 
+pdo.label=Export app menu tree config
+pdo.tooltip=Export current application menu tree structure
+#
+filename.label=File name
+filename.tooltip=File name of the export file including the path
+#

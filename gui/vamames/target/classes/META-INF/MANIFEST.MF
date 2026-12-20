@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Bundle-SymbolicName: vamames
+Bundle-Name: vamames
+Bundle-Activator: de.psi.metals.gui.vamames.VamamesActivator
+Require-Bundle: metalsgui-global,metalsgui-pes,metalsgui-sem
+Bundle-StartLevel: 199

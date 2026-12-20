@@ -1,0 +1,15 @@
+
+aenddatum.label   = Modification time
+aenddatum.tooltip = Time of the last modification
+
+aenderer.label   = Modifier
+aenderer.tooltip = Name of the user, who made the last modification   
+
+erstelldatum.label   = Creation time
+erstelldatum.tooltip = Time of the object creation
+
+ersteller.label   = Creator
+ersteller.tooltip = User, who created the object
+
+updatezaehler.label   = update counter
+updatezaehler.tooltip = Count of the object updates (used for optimistic locking)

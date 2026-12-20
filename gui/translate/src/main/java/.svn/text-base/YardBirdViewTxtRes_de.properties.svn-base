@@ -1,0 +1,4 @@
+#Created by JInto - www.guh-software.de
+#Tue Apr 24 17:35:24 CEST 2012
+yardbirdview.validation.ni.access.create.pallet.req=Diese Aktion ist nur an Lagerorten m\u00F6glich wo TM registiert werden k\u00F6nnen.
+yardbirdview.validation.pilecorrection=Stapelkorrektur nicht verf\u00FCgbar f\u00FCr den selektierten Platztyp.

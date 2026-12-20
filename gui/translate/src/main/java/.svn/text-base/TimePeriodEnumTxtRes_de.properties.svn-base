@@ -1,0 +1,8 @@
+#WARNING - this values shouldn't be case sensitive.
+YEAR = jahr,jahre,j
+MONTH = monat,monate
+WEEK = woche,wochen,w
+DAY = tag,tage,t
+HOUR = stunde,stunden,s
+MINUTE = minute,minuten,min,m
+SECOND = sekunde,sekunden,sec,s

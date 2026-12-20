@@ -1,0 +1,37 @@
+#Menu Item
+shipManagement.mainMenuGroup.buttontext = Load Shipping
+LoadBuildViewType.buttontext = Load Build
+LoadReleaseViewType.buttontext = Load Release
+LoadExecuteViewType.buttontext = Load Execute
+
+#Button Item
+sp.loadbuild.create.buttontext = Create Load
+sp.loadrelease.release.buttontext = Release
+sp.loadrelease.unrelease.buttontext = Cancel Release
+sp.loadrelease.delete.buttontext = Delete
+sp.loadexecute.assignmot.buttontext = Assign MoT
+sp.loadexecute.start.buttontext = Start
+sp.loadexecute.check.buttontext = Check
+sp.loadexecute.close.buttontext = Close
+sp.loadexecute.finish.buttontext = Finish
+sp.loadexecute.unload.buttontext = Unload
+
+#Confirm Text
+loadrelease.delete.question = Are you sure to delete this load?
+loadrelease.delete.title = Load delete confirm
+loadrelease.release.question = Are you sure to release this load?
+loadrelease.release.title = Load release confirm
+loadrelease.unrelease.question = Are you sure to un-release this load?
+loadrelease.unrelease.title = Load un-release confirm
+loadexecute.start.question = Are you sure to start this load?
+loadexecute.start.title = Load start confirm
+loadexecute.check.question = Are you sure to check this load?
+loadexecute.check.title = Load check confirm
+loadexecute.close.question = Are you sure to close this load?
+loadexecute.close.title = Load close confirm
+loadexecute.finish.question = Are you sure to finish this load? Load data will be sent to FG and TRS.
+loadexecute.finish.title = Load finish confirm
+loadexecute.unload.question = Are you sure to unload? You need to empty the MoT first.
+loadexecute.unload.title = Unload confirm
+
+

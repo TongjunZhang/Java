@@ -1,0 +1,8 @@
+pdo.label=   POS PSN Zuweisung
+pdo.tooltip=  Zuweisung von POS Instanzen zu Berichten
+dbinstance.label=       Datenbank Instanz  
+dbinstance.tooltip=     Datenbank Instanz        
+report.label=       Bericht 
+report.tooltip=     Bericht       
+psn.label=       PSN  
+psn.tooltip=     PSN       

@@ -1,0 +1,12 @@
+pdo.label= Distributor
+pdo.tooltip= Assignments of a printer or distributor to a distributor.
+distributor.label=       distributor  
+distributor.tooltip=     distributor       
+collated.label=       collated  
+collated.tooltip=     collated       
+copies.label=       copies  
+copies.tooltip=     copies       
+distOrPrinter.label=       Printer/distributor 
+distOrPrinter.tooltip=     Printer or distributor assigned to this distributor      
+printer.label=       printer  
+printer.tooltip=     printer       

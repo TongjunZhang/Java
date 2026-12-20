@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Bundle-SymbolicName: od-vamames
+Bundle-Name: Metalsgui OD Applikation
+Bundle-Activator: de.psi.metals.gui.vamames.od.VamamesOdAppActivator
+Require-Bundle: metalsgui-od
+Bundle-StartLevel: 199

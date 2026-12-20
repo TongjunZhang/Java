@@ -1,0 +1,30 @@
+//******************************************************************
+//                                                                 
+//  DummyTest.java                                               
+//  Copyright 2010 PSI AG. All rights reserved.              
+//  PSI PROPRIETARY/CONFIDENTIAL. Use is subject to license terms
+//                                                                 
+// ******************************************************************
+
+package de.psi.metals.gui.prj;
+
+import junit.framework.Assert;
+
+import org.junit.Test;
+
+/**
+ * Dummy test.
+ *
+ * @author created: zliu on 2010-3-24 10:59:31
+ * @author last change: $Author$ on $Date$
+ * @version $Revision$
+ */
+public class DummyTest {
+
+    @Test
+    public void testDummy() {
+        Assert.assertTrue( true );
+    }
+}
+
+

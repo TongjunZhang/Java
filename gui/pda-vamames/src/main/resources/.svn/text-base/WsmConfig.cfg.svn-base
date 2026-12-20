@@ -1,0 +1,54 @@
+# sample-configuration for WSM
+
+# the identifiers of the managed frameworks
+# possible values are FW1, FW2, ... FWn
+FW1.application.identifier=PSImetals
+
+# the method called to instantiate the application class
+# full classname
+#PSImetals.application.instantiation.class.name=de.psi.pjf.gui.gui.wsm.WsmApplication
+PSImetals.application.instantiation.class.name=de.psi.metals.gui.pda.PdaWsmApplication
+
+# which framework provides the login
+# value = $FWn.application.identifier
+application.login=PSImetals
+
+# which framework provides the preference manager
+# value = $FWn.application.identifier
+application.prop=PSImetals
+
+# which framework provides the component which fills an empty workspace
+# value = $FWn.application.identifier
+application.component=PSImetals
+
+# common settings for the application
+# this is an SDI-application (possible are SDI, MDI, DOCKING, PDA)
+application.type=MDI
+
+# orientation of the main-menu (VERTICAL, HORIZONTAL)
+application.menu.orientation=VERTICAL
+
+# should window-profiles be saved while closing the application
+# possible values: true, false
+wsm.profile.overwrite=false
+
+# should workspace be saved while closing the application
+# possible values: true, false
+wsm.workspace.overwrite=false
+
+# should WSM show the mainview tree
+# possible values: true, false
+wsm.mainview.tree=false
+
+# classname of the icon used for the info-frame - classpath
+application.icon.info=/icons/PSIicon.gif
+
+# classname of the icon used for the titlebars - classpath
+application.icon.title=/icons/PSI-Nuss.gif
+
+# see WsmConfigurationIf.isCPCloseOptionGlobal()
+# possible values: true, false
+pda.cp.close.global=false
+
+# we have our own splash screen.
+wsm.splash.screen=false
